@@ -1,6 +1,6 @@
 cask "diffity" do
-  version "0.2.0"
-  sha256 "71ba0610b99b3ca3746006a8452c83493486f7df2266bb3b25eec9cfb46ee50b"
+  version "0.17.0"
+  sha256 "cbbc648ab4b4e09904c63304a242bb805c4a49ce3ec31b978c6041d9a066e8e5"
 
   url "https://github.com/nilbuild/diffity/releases/download/v#{version}/Diffity_#{version}_universal.dmg"
   name "Diffity"
