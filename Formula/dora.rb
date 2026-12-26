@@ -5,8 +5,8 @@ class Dora < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/butttons/dora/releases/download/v3.0.1/dora-darwin-arm64"
-      sha256 "8833fb869d1178d911e3e60fc389fe08fa76354e36ae861df24fb3b64a0a5136"
+      url "https://github.com/butttons/dora/releases/download/v3.1.0/dora-darwin-arm64"
+      sha256 "94ff93710290d4ba903a2caad1099712a5e22a2c2c386d618e517ffbef897ad0"
     end
   end
 
